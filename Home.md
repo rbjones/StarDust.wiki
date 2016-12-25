@@ -1,4 +1,4 @@
-**StarDust** is the top level of a small stack of github repos which articulate an architecture for cosmic hybrid deductive hyper-intelligence and its implementation and exploitation.
+**StarDust** is the top level of a small stack of github repos which articulate an architecture for _cosmic hybrid deductive hyper-intelligence_ and its implementation and exploitation.
 
 In the early days the StarDust will consist of a README file, a wiki, possibly some conversations in a gitter chat room and hopefully slightly more concrete developments down at the bottom of the stack.
 

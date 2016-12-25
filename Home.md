@@ -10,7 +10,7 @@ I'm hoping to make this seem slightly more credible than it otherwise might be b
 
 ## The Cosmic Speculations
 
-- cosmic hybrid deductive hyper-intelligence  -  a short explanation of the terms
+- **cosmic hybrid deductive hyper-intelligence**  -  a short explanation of the terms
     * cosmic  
       think of this a single entity growing outwards across a large part of the milky way, approaching 100,000 light years across
     * hybrid  

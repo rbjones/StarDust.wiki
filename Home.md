@@ -27,6 +27,8 @@ The intellectual power of the our regions is there only to progress the agenda e
 
 - Integrating Smart and Scruff AI
 
+## [The Ambition](the ambition)
+
 ## The Layers
 
 Beneath this top level the enterprise is structured into three layers, which correspond to different kinds of knowledge, with correspondingly different ways of establishing and exploiting knowledge.

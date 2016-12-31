@@ -26,10 +26,7 @@ The cosmic speculations prominent here are a fantasy, which I hope can be given 
 - **[The Strategy](the strategy)**
 
 
-
-
- 
-
+[hype cycles](hype cycles)
 
 
 

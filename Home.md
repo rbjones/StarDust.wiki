@@ -8,10 +8,10 @@ Beneath this level the repositories will contain more detailed designs, prototyp
 The _hybrid intelligent cognitive cosmos_ described by this project would grow around these key features over an extended period of time.
 
 This project is very much about _artificial intelligence_ but the architecture proposed is _hybrid_, involving both organic and inorganic parts, and in the course of its realisation it is expected that evolution by design will make the distinction between _natural_ and _artificial_ untenable.
-It is therefore an architecture which speaks of various capabilities or functions but is intended to be entirely agnostic as to whether the capability is delivered by man, machine or cyborg.
-The viability of the architecture does not depend upon there being any intelligent artefacts, and the realisation of artificial intelligence within this architectural framework is not limited by the architecture to any inbuilt prejudice as to how AI might be realised. 
+It is therefore an architecture which speaks of various capabilities or functions but is intended to be entirely agnostic as to whether each capability is delivered by man, machine or cyborg.
+The viability of the architecture does not depend upon there being any intelligent artefacts, and the realisation of artificial intelligence within this architectural framework is not limited by the architecture by any inbuilt prejudice as to how machine intelligence might be realised. 
 
-It is just this top level repo which is _cosmic_, i.e. which considers the long term future of intelligent cognition and its expansion across the cosmos.
+It is just this top level repo which is _cosmic_, i.e. which considers the long term physically extended future of intelligent cognition and its expansion across the cosmos.
 The lower three layers of the stack are more pedestrian in addressing developments intended to take place in short timescales.
 
 So this wiki falls into two main parts, one indulging in this cosmic fantasy, and the other describing in a less speculative way the structuring of the cognition into three three architectural layers.

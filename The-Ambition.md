@@ -1,6 +1,8 @@
 
 ## The Ambition
 
+[The Cognitive Cosmos](the cognitive cosmos)
+
 The ambition here is broad.
 
 - [The Deductive Paradigm Shift](The Deductive Paradigm Shift)  

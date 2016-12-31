@@ -28,6 +28,7 @@ DA-Hol will begin as rhetoric, graduate through architectural exposition and hig
 
 For further detail on how this breaks down, follow the links (only present once they have gone blue) to the four sub-topics and then see the architectural sketch in this manifesto, after perusing the philosophical underpinnings.
 
+[hype cycles](hype cycles)
 
 
 

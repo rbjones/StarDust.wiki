@@ -19,13 +19,11 @@ All matters peculiar to one of those layers will then be addressed in the wiki (
 
 The cosmic speculations prominent here are a fantasy, which I hope can be given credence by much more concrete technical proposals on the details of the lowest layer of the the architecture, which is a small step forward from systems already in use.
 
-## [The Cognitive Cosmos](the cognitive cosmos)
+- **[The Ambition](the ambition)**
 
-## [The Ambition](the ambition)
+- **[The Architecture](the architecture)**
 
-## [The Architecture](the architecture)
-
-## [The Strategy](the strategy)
+- **[The Strategy](the strategy)**
 
 
 

@@ -10,7 +10,7 @@ So this wiki falls into two main parts, one indulging in this cosmic fantasy, an
 
 I'm hoping to make this seem slightly more credible than it otherwise might be by combining a good dose of futuristic thinking here with some quite definite proposals down at the bottom level in DA-Hol, but those will be in the DA-Hol wiki, not this one, here you only get a slimline account of the role of DA-Hol in the architecture.
 
-## The Cosmic Speculations
+## [The Cosmic Speculations](cosmic futures)
 
 - **cosmic hybrid deductive hyper-intelligence**  -  a short explanation of the terms
     * cosmic  
@@ -29,7 +29,7 @@ The intellectual power of the our regions is there only to progress the agenda e
 
 ## [The Ambition](the ambition)
 
-## The Layers
+## [The Layers](the layers)
 
 Beneath this top level the enterprise is structured into three layers, which correspond to different kinds of knowledge, with correspondingly different ways of establishing and exploiting knowledge.
 Its best to describe these from the bottom up, and we give here only the briefest descriptions with links to the separate wiki for each layer.

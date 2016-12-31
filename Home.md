@@ -23,7 +23,7 @@ The cosmic speculations prominent here are a fantasy, which I hope can be given 
 
 ## [The Ambition](the ambition)
 
-## [The Architecture](the layers)
+## [The Architecture](the architecture)
 
 ## [The Strategy](the strategy)
 

@@ -1,5 +1,5 @@
 
-## The Cognitive Cosmos
+### The Cognitive Cosmos
 
 
 - **cosmic hybrid deductive hyper-intelligence**  -  a short explanation of the terms

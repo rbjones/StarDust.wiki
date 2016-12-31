@@ -1,6 +1,7 @@
 
-## The Layers
+## The Architecture
 
+The proposed cognitive cosmos may be thought of as formed in three layers.
 
 Beneath this top level the enterprise is structured into three layers, which correspond to different kinds of knowledge, with correspondingly different ways of establishing and exploiting knowledge.
 Its best to describe these from the bottom up, and we give here only the briefest descriptions with links to the separate wiki for each layer.

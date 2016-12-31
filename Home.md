@@ -10,7 +10,7 @@ So this wiki falls into two main parts, one indulging in this cosmic fantasy, an
 
 I'm hoping to make this seem slightly more credible than it otherwise might be by combining a good dose of futuristic thinking here with some quite definite proposals down at the bottom level in DA-Hol, but those will be in the DA-Hol wiki, not this one, here you only get a slimline account of the role of DA-Hol in the architecture.
 
-## [The Cosmic Speculations](cosmic futures)
+## [The Cognitive Cosmos](the cognitive cosmos)
 
 ## [The Ambition](the ambition)
 

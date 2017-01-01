@@ -19,12 +19,15 @@ All matters peculiar to one of those layers will then be addressed in the wiki (
 
 The cosmic speculations prominent here are a fantasy, which I hope can be given credence by much more concrete technical proposals on the details of the lowest layer of the the architecture, which is a small step forward from systems already in use.
 
-- **[The Ambition](the ambition)**
+- **[The Ambition](the ambition)**  
+We propose an architectural framework capable of supporting the development of an integrated hybrid intelligence coextensive with the reach of humanity through the cosmos.
 
-- **[The Architecture](the architecture)**
+- **[The Architecture](the architecture)**  
+The proposed architecture is a stack of three layers.
+The lowest is pure logic, the next supports descriptive formal models, their establishment from sensory inputs and their application in effecting change through actuators, and the highest in developing value systems and deploying these in choice of courses of action to be effected by the lower layers.
 
 - **[The Strategy](the strategy)**
-
+The strategy addresses both technical matters pertinent to realisation of the ambition and organisational and financial considerations essential to implementation and proliferation.
 
 
 

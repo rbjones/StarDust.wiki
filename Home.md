@@ -19,7 +19,7 @@ All matters peculiar to one of those layers will then be addressed in the wiki (
 
 The cosmic speculations prominent here are a fantasy, which I hope can be given credence by much more concrete technical proposals on the details of the lowest layer of the the architecture, which is a small step forward from systems already in use.
 
-- **[The Ambition](the ambition)**  
+- **[The Ambition](The-Ambition)**  
 We propose an architectural framework capable of supporting the development of an integrated hybrid intelligence coextensive with the reach of humanity through the cosmos.
 
 - **[The Architecture](the architecture)**  

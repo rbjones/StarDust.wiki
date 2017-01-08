@@ -1,34 +1,30 @@
-# [StarDust](StarDust)
+# StarDust
 
-StarDust is an architecture for cosmic intelligence, structured in three parts which may be thought of as forming an architectural stack.
-The architecture is under development in a set of four github repositories (one for the whole, and one for each of the principal parts).
-Its high level description is provided in wikis associated with those repos.
+StarDust is a small constellation of projects concerned with the automation of deductive reason and its applications.
 
-Beneath this level the repositories will contain more detailed designs, prototypes and implementations of key features of the architecture.
-The _hybrid intelligent cognitive cosmos_ described by this project would grow around these key features over an extended period of time.
+This automation is intended to encompass the whole of mathematics, particularly of course, the theoretical development of mathematics, reaching its most abstract and abstruse parts, though most likely addressing applicable mathematics first.
+This cannot be achieved without _intelligence_ of the highest order, and is therefore beyond the state-of-the-art for completely automated reasoning, and so in this project we envisage, as in the field of Interactive Theorem Proving, that the less trivial results will be realised (at least in the early stages) by man and machine working together, to which arrangement I will refer by the term _hybrid intelligence_.
 
-This project is very much about _artificial intelligence_ but the architecture proposed is _hybrid_, involving both organic and inorganic parts, and in the course of its realisation it is expected that evolution by design will make the distinction between _natural_ and _artificial_ untenable.
-It is therefore an architecture which speaks of various capabilities or functions but is intended to be entirely agnostic as to whether each capability is delivered by man, machine or cyborg.
-The viability of the architecture does not depend upon there being any intelligent artefacts, and the realisation of artificial intelligence within this architectural framework is not limited by the architecture to any single implementation paradigm. 
+Many believe that the pace of change is growing and that in relatively brief timeframe radical advances in artificial intelligence will be secured.
+Because these projects are conceived of as contributing to a technological domain which is expected to be radically transformed, its future relevance depends upon how well it is aligned, not so much with todays information technology, but with the very different environment into which we will soon be thrust.
+For this reason I seek, in describing the project, to place it in the context of that future as I see it, and to make a connection between the details of the proposed architecture and the character of that future.
 
-It is just this top level StarDust repo which is _cosmic_, i.e. which considers the long term physically extended future of intelligent cognition and its expansion across the cosmos.
-The lower three layers of the stack are more pedestrian in addressing developments intended to take place in shorter timescales.
+I begin therefore by peering into the future:
 
-The StarDust wiki falls into three main parts, one indulging in this cosmic fantasy, another describing in a less speculative way the structuring of the cognition into three three architectural layers, and the last addressing strategy for refining and implementing the ideas.
-All matters peculiar to one of those layers will then be addressed in the wiki (or chapter) for that layer.
+[Cosmic Hybrid Deductive Intelligence](Cosmic-Hybrid-Deductive-Intelligence)
 
-The cosmic speculations prominent here are a fantasy, which I hope can be given credence by much more concrete technical proposals on the details of the lowest layer of the the architecture, which is a small step forward from systems already in use.
+and then some words about an old controversy which many will now think settled:
 
-- **[The Ambition](The-Ambition)**  
-We propose an architectural framework capable of supporting the development of an integrated hybrid intelligence coextensive with the reach of humanity through the cosmos.
-
-- **[The Architecture](The-Architecture)**  
-The proposed architecture is a stack of three layers.
-The lowest is pure logic, the next supports descriptive formal models, their establishment from sensory inputs and their application in effecting change through actuators, and the highest in developing value systems and deploying these in choice of courses of action to be effected by the lower layers.
-
-- **[The Strategy](The-Strategy)**
-The strategy addresses both technical matters pertinent to realisation of the ambition and organisational and financial considerations essential to implementation and proliferation.
+[GOFAI versus Deep Neural Nets](GOFAI-versus-Deep-Neural-Nets)
 
 
+
+
+
+
+
+
+
+[StarDust](StarDust)
 
 

@@ -40,6 +40,4 @@ The services come in three layers corresponding to the three associated subproje
 
 
 
-[StarDust](StarDust)
-
 

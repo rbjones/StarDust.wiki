@@ -24,7 +24,7 @@ The services come in three layers corresponding to the three associated subproje
 - HoLoTruth  
   concerned the establishment and management of Higher Order LOgical Truth, providing Proof As A service.
 
-- HoLoMod
+- HoLoMod  
   concerned with empirical and other models in HOL, with Smart Oracles as a service.
 
 - HoLoVal  

@@ -22,13 +22,15 @@ Aside from this cosmic context, the project is intended to develop open source s
 The services come in three layers corresponding to the three associated subprojects which are:
 
 - HoLoTruth  
-  proving Proof as a Service
+  concerned the establishment and management of Higher Order LOgical Truth, providing Proof As A service.
 
-- HoLo
-
+- HoLoMod
+  concerned with empirical and other models in HOL, with Smart Oracles as a service.
 
 - HoLoVal  
-  Value refinement and implementation as a Service 
+  Value refinement and implementation as a service.
+
+
 
 
 

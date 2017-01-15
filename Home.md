@@ -2,7 +2,7 @@
 
 StarDust is a small constellation of projects concerned with the automation of deductive reason and its applications.
 
-[The Story](0)
+[The Story](1)
 
 This automation is intended to encompass the whole of mathematics, particularly of course, the theoretical development of mathematics, reaching its most abstract and abstruse parts, though most likely addressing applicable mathematics first.
 This cannot be achieved without _intelligence_ of a high order, and is therefore beyond the present state-of-the-art for completely automated reasoning.

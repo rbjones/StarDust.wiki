@@ -1,2 +1,2 @@
-The StarDust wiki
-=================
+StarDust
+========

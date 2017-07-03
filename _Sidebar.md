@@ -5,6 +5,7 @@ StarDust
   * 1.1.1 [Hybrid Deductive Intelligence](1.1.1)
   * 1.1.2 [Universal Fulfillment](1.1.2)
 - 1.2 [Philosophical Fundamentals](1.2)
+  * 1.2.1 [The Development of Language and the Representation of Knowledge](1.2.1)
 - 1.3 [The Architecture](1.3)
 - 1.4 [The Strategy](1.4)
 

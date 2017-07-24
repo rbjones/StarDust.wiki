@@ -1,4 +1,4 @@
-**The Future**
+***The Future***
 
 
 The sketch drawn here of the distant future is provided as context for ideas presented elsewhere about how we might progress in much shorter timeframes.
@@ -14,5 +14,5 @@ From this we can reasonably assume that if interstellar migration is humanly ach
 Part of this sketch is concerned with our long term future as our civilisation expands its influence across the galaxy and the universe.
 For this we may think of timescales in the tens of billions of years.
 
-The principal tool I will deploy in reasoning over these timescales is extrapolation 
+The principle tool I will deploy in reasoning over these timescales is extrapolation 
 

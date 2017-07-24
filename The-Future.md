@@ -1,4 +1,4 @@
-# The Future
+# Distant Futures
 
 
 The sketch drawn here of the distant future is provided as context for ideas presented elsewhere about how we might progress in much shorter timeframes.

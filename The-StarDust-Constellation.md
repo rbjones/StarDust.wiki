@@ -1,5 +1,3 @@
-# The StarDust Constellation
-
 The StarDust Constellation is a small group of "projects" based in Github repositories.
 
 They are concerned with [_hybrid deductive intelligence_](1.1.1) and its applications.

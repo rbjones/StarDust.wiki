@@ -1,6 +1,3 @@
-
-## Philosophical Fundamentals
-
 As the StarDust project is first being formulated, there is enormous interest, not only academic but commercial, in "artificial intelligence" as _Deep Learning_ effected by simulations of neural nets.
 Not for the first time, the idea that AI can best be achieved by study and replication of the methods used in the human brain, has come to preponderate, to the extent now that the more formal approaches, often based in or related to formal logical notations, are scarcely mentioned, save to underline what researchers and application developers are not doing.
 

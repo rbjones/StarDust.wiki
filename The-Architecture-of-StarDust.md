@@ -1,6 +1,3 @@
-
-## The Architecture of StarDust
-
 The project is intended to develop open source software for deployment in delivering certain cognitive services.
 The services come in three layers corresponding to the three associated sub-projects which are:
 

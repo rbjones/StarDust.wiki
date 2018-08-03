@@ -1,6 +1,3 @@
-
-### Hybrid Deductive Intelligence
-
 Think of this as a variant on _Artificial General Intelligence_ in the following ways:
 
 - hybrid,  

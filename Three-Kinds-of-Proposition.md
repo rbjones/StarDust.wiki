@@ -1,6 +1,3 @@
-
-### Three Kinds of Proposition
-
 The philosopher David Hume (among others) drew two important distinctions between kinds of propositions, which provide important insights into how we can develop, organise and create knowledge.
 For this reason these distinctions form a philosophical basis for the division of StarDust into sub-projects.
 

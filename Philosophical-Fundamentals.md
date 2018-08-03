@@ -11,11 +11,11 @@ Be that as it may, it is not my purpose here, or that of the StarDust projects t
 
 Even if we seek only to re-implement and scale up human-like cognition, the capabilities which are addressed by StarDust are worthwhile applications of that kind of capability, and the possibility that addressing these applications in advance of the realisation of artificial general intelligence (AGI) might accelerate achievement of AGI may be thought of as a bonus extra.
 
-**[The Development of Language and The Representation of Knowledge](1.2.1)**
+**[Language Development and Knowledge Representation](Language-Development-and-Knowledge-Representation)**
 
-**[Three Kinds of Proposition](1.2.2)**
+**[Three Kinds of Proposition](Three-Kinds-of-Proposition)**
 
-**[The Deductive Paradigm Shift](1.2.3)**
+**[The Deductive Paradigm Shift](The-Deductive-Paradigm-Shift)**
 
 
 

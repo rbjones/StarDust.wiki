@@ -8,6 +8,6 @@ _Hybrid_ intelligence of course, we already have, that's how mathematics is done
 
 Many believe that the pace of change is growing and that in relatively brief timescales radical advances in artificial intelligence will be secured. Because these projects are conceived of as contributing to a technological domain which is expected to be radically transformed, its future relevance depends upon how well it is aligned, not so much with todays information technology, but with the very different environment into which we will soon be thrust. For this reason I seek, in describing the project, to place it in the context of that future as I see it, and to make a connection between the details of the proposed architecture and the character of that future.
 
-*[Context for StarDust](1.1.3)*
+*[Context for StarDust](Context-for-StarDust)*
 
 

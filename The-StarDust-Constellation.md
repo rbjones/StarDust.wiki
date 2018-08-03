@@ -16,10 +16,10 @@ This StarDust repo provides the highest level view, gives a first indication of 
 
 At its highest level, Stardust is intended to be a substantial enterprise, independently of the three sub-projects, primarily as a philosophical exercise in "Cognitive Architecture".
 
-- [The Aims of StarDust](1.1)
-- [Philosophical Fundamentals](1.2)
-- [The Architecture](1.3)
-- [The Strategy](1.4)
+- [The Aims of StarDust](The-Aims-of-StarDust)
+- [Philosophical Fundamentals](Philosophical-Fundamentals)
+- [The Architecture](The-Architecture)
+- [The Strategy](The Strategy)
 
  
 

@@ -8,6 +8,10 @@ There is one overarching project, [StarDust](StarDust), together with three subs
 - [Models and Contracts](https://github.com/rbjones/HoLoMod/wiki)
 - [Values and Objectives](https://github.com/rbjones/HoLoVal/wiki)
 
+- [Language, Truth and Proof](HoLoTruth/wiki)
+- [Models and Contracts](HoLoMod/wiki)
+- [Values and Objectives](HoLoVal/wiki)
+
 
 
 

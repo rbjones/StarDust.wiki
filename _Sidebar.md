@@ -11,6 +11,7 @@ StarDust
   * 1.2.2 [Three Kinds of Proposition](Three-Kinds-of-Proposition)
 - 1.3 [The Architecture](The-Architecture)
 - 1.4 [The Strategy](The-Strategy)
+- 1.4.2 [Singularities](Singularities)
 
  
 

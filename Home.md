@@ -20,8 +20,8 @@ This is still a central feature of the aspiration.
 
 - HOL as _universal_ _abstract_ fundamental representation
 
-I think of the abstract syntax of HOL as universal, since the abstract syntax of any finitary language is expressed as a set of constructors for each syntactic category, providing the alternative ways in which expressions of that category can be made. This is easily modelled by defining a constant of appropriate type for each of the constructors. This syntactic structure can be given meaning which corresponds to the semantics of the language.  The types off the constructors provide a lightweight account of the abstract syntax, and their definitions render the semantics, and hence the expressions of any language may be suitably represented by terms in HOL.
-HOL reduces all variable binding to the binding of lambda expressions, with the particular semantic characteristics captured by an functional which maps the resulting functions to the structures intended in the relevant variable binding structure.
+I think of the abstract syntax of HOL as universal, since the abstract syntax of any finitary language is expressed as a set of constructors for each syntactic category, providing the alternative ways in which expressions of that category can be made. This is easily modelled by defining a constant of appropriate type for each of the constructors. This syntactic structure can be given meaning which corresponds to the semantics of the language.  The types of the constructors provide a lightweight account of the abstract syntax, and definition can be given to the constants which render the semantics of the relevant language, and hence the expressions of any finitary language may be suitably represented by terms in HOL.
+HOL reduces all variable binding to the binding in lambda expressions, with the particular semantic characteristics of the bindings captured by a functional which maps the functions denoted by the lambda expressions to the values expected for the relevant variable binding structure.
 
 - Promoting and Supporting a shift to a deductive development paradigm
 
@@ -29,9 +29,27 @@ The project remains totally dedicated to exploiting the application of formal no
 
 - The LCF paradigm
 
-I'm not sure to what extent the project was committed to the proof support through the LCF paradigm, it may have just been a silent presumption on my part that it was the obvious way to go.  Anyway it's still in the mix, but I have more radical ideas in mind now, which might possibly be seen as a break from strict adherence to that paradigm. Possibly the single most important feature of that paradigm is that instead of a proof being a sequence of statements leading to the desired conclusion in steps which are primitive inference steps, a proof becomes the _computation_ of a theorem by stages which also correspond to the primitive inference rules of the logic, together with mechanisms which prevent any other from computation from delivering purporting theorems.
+I'm not sure to what extent the project was committed to proof support through the LCF paradigm, it may have just been a silent presumption on my part that it was the obvious way to go.  Anyway it's still in the mix, but I have more radical ideas in mind now, which might possibly be seen as a break from strict adherence to that paradigm. Possibly the single most important feature of that paradigm is that instead of a proof being a sequence of statements leading to the desired conclusion in steps which are primitive inference steps, a proof becomes the _computation_ of a theorem by stages which also correspond to the primitive inference rules of the logic, together with mechanisms (the metalanguage type system) which prevent any other computation from delivering theorems.
 
-In the project recast, proof by computation remains very much on the agenda, but I have in mind broadening the ways in which such computations can be undertaken, to allow the results of any function which has been proven to be logically sound.
+In the project recast, proof by computation remains very much on the agenda, but I have in mind broadening the ways in which such computations can be undertaken, to allow the results of any function which has been proven to be logically sound. It is likely that rather than a distinct metalanguage HOL will serve as both object and metalanguage (to support reasoning about proof algorithms).
+
+## Alpha-Zero-like AI
+
+This is not actually new, but was probably never mentioned in the original StarDust, but the way to achieve AI in this kind of technology is using techniques similar to those used in DeepMinds Alpha-Zero, rather than, say, the techniques which have delivered `large language models' (LLMs).
+
+The key features of relevance are:
+
+- These are `perfect information spaces'.  You have definite rules and you can in principle use the British Museum Algorithm to solve them, but in practice will only get good if you get some good heuristics to shrink the search space down.
+There are special features in the theorem proving case which complicate the application of this method.
+In the case of Chess and Go we have just one game we are playing, so the rules are fixed and the context is just the play of the game so far.
+For theorem proving you really have a different game for each theoretical context in which you are working (i.e. each "theory" as that term is used in mathematical logic).
+This probably means that the neural nets which are likely used to build heuristics may have to be stratified.
+Research is in progress on this kind of structure.
+
+
+
+
+
 
 ## Singular Engineering
 

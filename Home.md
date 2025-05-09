@@ -59,7 +59,7 @@ The most radical of these which has only very recently achieved a prominent plac
 In thinking through the idea in the context of StarDust I have chosen a refined and more definite conception of 'a singularity' which is at present playing an important role in my strategic thinking.  The particular conception of singularity upon which that refinement is based is that of a system potentially having the capability to redesign itself, or an improved version of itself, progressing to the point at which that happens and enables a virtuous and rapidly accelerating cycle of redesign achieving otherwise inconceivably augmented capabilities of the relevant kind.
 In the folklore the idea that this becomes out of control features, which I don't regard as inevitable, but clearly is a risk.
 
-In this 'refined' conception of singularity we are not limited to the one, possibly cataclysmic event, but might benefit from more that one singularity, as I will illustrate below.
+In this 'refined' conception of singularity we are not limited to the one, possibly cataclysmic, event but might benefit from more that one singularity, as I will illustrate below.
 This lead me on to think of deliberately targeting singularities as a development strategy, and to the concept of 'Singular Engineering', an idea which is really quite a long way off the wall, but might possibly prove productive.
 It is in the context of this singular thinking that I have been reconsidering the central features of StarDust and how they might be realised.
 

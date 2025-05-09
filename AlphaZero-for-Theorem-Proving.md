@@ -43,3 +43,22 @@ While I might not be able to point to a system that *explicitly* brands itself a
 **Conclusion:**
 
 While a system perfectly fitting your description might not be widely established with a specific name, the *ideas* of combining AlphaZero-like reinforcement learning with hierarchical neural networks to exploit the structure of logical theories are definitely being explored in the field of AI-assisted theorem proving, particularly within neuro-symbolic AI and research on learning proof strategies. As the field progresses, we are likely to see more explicit architectures that leverage hierarchical neural nets to reason more effectively within the layered structures of formal mathematics. The "Reasoning in Reasoning" framework is a promising step in this direction.
+
+
+[2205.14229] Learning to Find Proofs and Theorems by Learning to Refine Search Strategies: The Case of Loop Invariant Synthesis - arXiv
+arxiv.org
+
+Formal Mathematical Reasoning: A New Frontier in AI - arXiv
+arxiv.org
+
+Formal Theorem Proving by Rewarding LLMs to Decompose Proofs Hierarchically | OpenReview
+openreview.net
+
+[2411.07269] Learning From Graph-Structured Data: Addressing Design Issues and Exploring Practical Applications in Graph Representation Learning - arXiv
+www.arxiv.org
+
+Deep Learning Recommendations for the ACL2 Interactive Theorem Prover - Digital Commons @ Cal Poly
+digitalcommons.calpoly.edu
+
+Reasoning in Reasoning: A Hierarchical Framework for Better and Faster Neural Theorem Proving | OpenReview
+openreview.net

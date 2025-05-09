@@ -1,4 +1,8 @@
-Yes, the intersection of AlphaZero-like methods and hierarchical neural networks within formal theorem proving is an active and promising area of research. Here's a deeper look at what's happening:
+The following was written by Gemini.
+
+*HNN's and AlphaZero for Theorem Proving*
+
+The intersection of AlphaZero-like methods and hierarchical neural networks within formal theorem proving is an active and promising area of research. Here's a deeper look at what's happening:
 
 **1. AlphaZero Principles in Theorem Proving:**
 

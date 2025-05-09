@@ -44,7 +44,7 @@ There are special features in the theorem proving case which complicate the appl
 In the case of Chess and Go we have just one game we are playing, so the rules are fixed and the context is just the play of the game so far.
 For theorem proving you really have a different game for each theoretical context in which you are working (i.e. each "theory" as that term is used in mathematical logic).
 This probably means that the neural nets which are likely used to build heuristics may have to be stratified.
-Research is in progress on this kind of structure, see [AlphaZero for Theorem Proving](AlphaZero-for-Theorem-Proving)
+Research is in progress on this kind of structure, see [AlphaZero for Theorem Proving](AlphaZero-Methods-for-Theorem-Proving)
 
 
 

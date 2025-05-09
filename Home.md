@@ -33,7 +33,29 @@ I'm not sure to what extent the project was committed to the proof support throu
 
 In the project recast, proof by computation remains very much on the agenda, but I have in mind broadening the ways in which such computations can be undertaken, to allow the results of any function which has been proven to be logically sound.
 
-## New Ideas for StarDust reconceived
+## Singular Engineering
+
+At this moment, I have a number of ideas which I would like to fit together into a coherent strategy for a revamped StarDust but have not yet accomplished that end.
+The most radical of these which has only very recently achieved a prominent place in my mind is the idea of "The Singularity" familiar in science fiction (Verner Vinge), and now a piece of AI folklore.
+
+In thinking through the idea in the context of StarDust I have chosen a refined and more definite conception of `a singularity' which is at present playing an important role in my strategic thinking.  The particular conception of singularity upon which that refinement is based is that of a system potentially having the capability to redesign itself, or an improved version of itself, progressing to the point at which that happens and enables a virtuous and rapidly accelerating cycle of redesign achieving otherwise inconceivably augmented capabilities of the relevant kind.
+In the folklore the idea that this becomes out of control features, which I don't regard as inevitable, but clearly is a risk.
+
+In this `refined' conception of singularity we are not limited to the one, possibly cataclysmic event, but might benefit from more that one singularity, as I will illustrate below.
+This lead me on to think of deliberately targeting singularities as a development strategy, and to the concept of `Singular Engineering', an idea which is really quite a long way off the wall, but might possibly prove productive.
+It is in the context of this singular thinking that I have been reconsidering the central features of StarDust and how they might be realised.
+
+I'll say a little more about the notion of singularity before introducing the other principle elements in the StarDust ideological mix.
+
+
+
+
+
+
+
+ 
+
+
 
 
 
